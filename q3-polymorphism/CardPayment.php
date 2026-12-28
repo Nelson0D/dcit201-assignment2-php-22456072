@@ -11,8 +11,8 @@ class CardPayment implements PaymentMethod {
         $this->cardNumber = $cardNumber;
     }
 
-    public function getName(); string {;
-        return "Card ending: " . substr($this->cardNumber, -4)
+    public function getName(): string {
+        return "Card ending: " . substr($this->cardNumber, -4);
     }
 
     public function getFee(float $amount): float {

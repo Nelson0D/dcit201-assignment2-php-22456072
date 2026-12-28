@@ -5,7 +5,7 @@ declare(strict_types=1);
 class BankTransfer implements PaymentMethod {
     private string $bankName;
 
-    public function __construct(strict $bankName) {
+    public function __construct(string $bankName) {
         $this->bankName = $bankName;
     }
 
