@@ -1,9 +1,10 @@
-//Name: Nelson Owusu Duodu  Student ID: 22456072  Question 1
 <?php
+//Name: Nelson Owusu Duodu  Student ID: 22456072  Question 1
+
 declare(strict_types=1);
 
 class StudentRecord {
-    private array $scores = []
+    private array $scores = [];
 
     public function __construct(
         public readonly string $studentId,
@@ -24,13 +25,13 @@ public function setName(string $name): void
     $this->name = $name;
     }
 
-    public function getName: string {
+    public function getName(): string {
         return $this->name;
     }
 
     public function addScore(string $courseCode, float $score): bool {
         if (strlen($courseCode) !== 8
-        || !ctype_digit(substr($courseCode, 0, 4))
+        || !ctype_upper(substr($courseCode, 0, 4))
         || $courseCode[4] !== " "
         || $score < 0 || $score > 100
         || isset($this->scores[$courseCode])) {
@@ -50,9 +51,9 @@ public function getCourseCount(): int {
 
 public function getAverage(): float {
     if (count($this->scores) === 0) {
-    return 0
+    return 0;
     }
-    return round(array_sum($this->score) / count($this->scores), 2)
+    return round(array_sum($this->scores) / count($this->scores), 2);
 }
 
 public function getGrade(string $courseCode): string {

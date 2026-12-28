@@ -1,6 +1,6 @@
+<?php
 //Name: Nelson Owusu Duodu  Student ID: 22456072  Question 1
 
-<?php
 declare(strict_types=1);
 
 require_once "StudentRecord.php";
@@ -34,7 +34,7 @@ try {
 }
 
 try {
-    print_r($record->scores)
+    print_r($record->scores);
 } catch (Error $e) {
     echo $e->getMessage() . "\n";
 }
@@ -44,3 +44,4 @@ try {
 } catch (Error $e) {
     echo $e->getMessage() . "\n";
 }
+
